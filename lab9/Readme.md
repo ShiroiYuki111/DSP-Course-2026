@@ -33,10 +33,10 @@ This assignment implements a MATLAB computer vision script (`tire_stud_detector.
 ## Results
 
 ### Studded Tire (`studded_tire.jpeg`)
-![Studded Tire Detection Result](Figure_1.png)
+![Studded Tire Detection Result](Detection_studded_tire.png)
 
 ### Non-Studded Tire (`summer_tire.jpg`)
-![Non-Studded Tire Detection Result](Figure_2.png)
+![Non-Studded Tire Detection Result](Detection_summer_tire.png)
 
 ---
 
